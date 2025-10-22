@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <title>Perdido no mar</title>
+</head>
+
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png" alt="">
+            <p>Você está em um barco no meio do mar, perdido, seus suprimentos estão acabando, até que acabou vendo duas
+                ilhas</p>
+            <button class="btn-proximo" data-proximo="1">Uma bela ilha, cheia de belas árvores e águas claras ao seu
+                redor</button>
+            <button class="btn-proximo" data-proximo="2">Uma ilha com uma aparência nada agradável e águas
+                turvas</button>
+        </div>
+        
+        <div class="passo" id="passo-1">
+            <img src="img/cenario-passo1.png" alt="">
+            <p>Você vai para a bela ilha e assim que pisa, encontra um monte de nativos que o acolhe</p>
+            <button class="btn-proximo" data-proximo="3">Ficar com os nativos</button>
+            <button class="btn-proximo" data-proximo="5">Fulgir deles</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <img src="img/cenario-passo2.png" alt="">
+            <p>Ao adentrar na ilha obscura, percebe-se que está com sede, você percebe um belo riacho com águas azuis
+               brilhantes</p>
+            <button class="btn-proximo" data-proximo="8">Tomar a água do riacho</button>
+            <button class="btn-proximo" data-proximo="9">Ignorar e continuar andando</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <img src="img/cenario-passo3.png" alt="">
+            <p>Ao ficar com os nativos, eles te entregam bebida e comida</p>
+            <button class="btn-proximo" data-proximo="4">tomar e beber do que eles entregaram</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="img/cenario-passo4.png" alt="">
+            <p>Voce morre envenenado</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <img src="img/cenario-passo5.png" alt="">
+            <p>Ao fulgir dos nativos você se depara com um pantano no seu caminho</p>
+            <button class="btn-proximo" data-proximo="6">passar pelo pantano</button>
+            <button class="btn-proximo" data-proximo="7">se matar</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <img src="img/cenario-passo7.png" alt="">
+            <p>Voce morre</p>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <img src="img/cenario-passo6.png" alt="">
+            <p>Ao passar pelo pantano você está cheio de vermes e bactérias parasitas e acaba morrendo por excesso de doenças</p>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <img src="img/cenario-passo8.png" alt="">
+            <p>Ao tomar a água do riacho você acaba desmaiando e antes disso acontecer, acaba por ver um vuto</p>
+            <button class="btn-proximo" data-proximo="10">continuar</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <img src="img/cenario-passo9.png" alt="">
+            <p>Logo a frente avista-se uma vila</p>
+            <button class="btn-proximo" data-proximo="10">Chegar lá para pedir apoio</button>
+            <button class="btn-proximo" data-proximo="11">Ignorar</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <img src="img/cenario-passo11.png" alt="">
+            <p>Ao continuar seguindo, você desmaia de exaustão e acaba por morrer</p>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <img src="img/cenario-passo10.png" alt="">
+            <p>A beira da euxautão e após ter desmaiado, acorda em uma cama</p>
+            <button class="btn-proximo" data-proximo="17">Investigar o local</button>
+            <button class="btn-proximo" data-proximo="13">Fulgir com alguns recursos</button>
+        </div>
+
+        <div class="passo" id="passo-13">
+            <img src="img/cenario-passo13.png" alt="">
+            <p>Ao fulgir com alguns recursos, começa a chover</p>
+            <button class="btn-proximo" data-proximo="14">Se abrigar em uma caverna</button>
+            <button class="btn-proximo" data-proximo="15">Se abrigar debaixo de uma árvore</button>
+        </div>
+
+        <div class="passo" id="passo-14">
+            <img src="img/cenario-passo14.png" alt="">
+            <p>Ao entrar na caverna você se depara com um urso raivoso e tenta fulgir, mas, na saida há um urso chegando e você acaba morto</p>
+        </div>
+
+        <div class="passo" id="passo-15">
+            <img src="img/cenario-passo15.png" alt="">
+            <p>Ao se abrigar debaixo da árvore, você é engolido por uma serpente que estava em seu topo</p>
+        </div>
+
+        <div class="passo" id="passo-17">
+            <img src="img/cenario-passo17.png" alt="">
+            <p>Ao Investigar o local, você acaba vendo uma pessoa e ela também o avista</p>
+            <button class="btn-proximo" data-proximo="13">Fulgir</button>
+            <button class="btn-proximo" data-proximo="16">Ficar e tentar conversar</button>
+        </div>
+
+        <div class="passo" id="passo-16">
+            <img src="img/cenario-passo16.png" alt="">
+            <p>Ao ficar para tentar conversar, você descobre que eles são boas pessoas, e, eles te ajudam saciando sua fome e também na sua procura por resgate!</p>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
